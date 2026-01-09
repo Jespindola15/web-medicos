@@ -26,7 +26,7 @@ const features = [
 
 export default function AboutSection() {
   return (
-    <section id="about" className="bg-secondary py-20 sm:py-32">
+    <section id="about" className="bg-background py-20 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
