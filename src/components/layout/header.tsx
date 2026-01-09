@@ -18,6 +18,11 @@ const NAV_LINKS = [
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -76,41 +81,43 @@ export default function Header() {
           <Button onClick={handleButtonClick('#contact')}>Aplica Ahora</Button>
         </div>
         <div className="md:hidden">
-          <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] bg-background">
-              <div className="flex flex-col h-full">
-                <div className="flex items-center justify-between border-b pb-4">
-                   <a href="#home" onClick={handleScrollTo('#home')} className="flex items-center gap-2">
-                    <Stethoscope className="h-6 w-6 text-primary" />
-                    <span className="font-headline text-xl font-semibold text-foreground">
-                      SportmedAcademy
-                    </span>
-                  </a>
-                </div>
-                <nav className="flex flex-col gap-4 mt-8">
-                  {NAV_LINKS.map((link) => (
-                    <a
-                      key={link.href}
-                      href={link.href}
-                      onClick={handleScrollTo(link.href)}
-                      className="text-lg font-medium text-foreground transition-colors hover:text-primary"
-                    >
-                      {link.label}
+         {isClient && (
+            <Sheet open={open} onOpenChange={setOpen}>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Toggle menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-[300px] bg-background">
+                <div className="flex flex-col h-full">
+                  <div className="flex items-center justify-between border-b pb-4">
+                     <a href="#home" onClick={handleScrollTo('#home')} className="flex items-center gap-2">
+                      <Stethoscope className="h-6 w-6 text-primary" />
+                      <span className="font-headline text-xl font-semibold text-foreground">
+                        SportmedAcademy
+                      </span>
                     </a>
-                  ))}
-                </nav>
-                <div className="mt-auto">
-                    <Button className="w-full" onClick={handleButtonClick('#contact')}>Aplica Ahora</Button>
+                  </div>
+                  <nav className="flex flex-col gap-4 mt-8">
+                    {NAV_LINKS.map((link) => (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        onClick={handleScrollTo(link.href)}
+                        className="text-lg font-medium text-foreground transition-colors hover:text-primary"
+                      >
+                        {link.label}
+                      </a>
+                    ))}
+                  </nav>
+                  <div className="mt-auto">
+                      <Button className="w-full" onClick={handleButtonClick('#contact')}>Aplica Ahora</Button>
+                  </div>
                 </div>
-              </div>
-            </SheetContent>
-          </Sheet>
+              </SheetContent>
+            </Sheet>
+          )}
         </div>
       </div>
     </header>
