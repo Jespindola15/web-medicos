@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { href: "#mentors", label: "Mentores" },
   { href: "#syllabus", label: "Plan de Estudios" },
   { href: "#testimonials", label: "Testimonios" },
+  { href: "#faq", label: "Preguntas Frecuentes" },
 ];
 
 export default function Header() {

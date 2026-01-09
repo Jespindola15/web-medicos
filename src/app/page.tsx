@@ -5,6 +5,7 @@ import PowerSection from '@/components/sections/power';
 import MentorsSection from '@/components/sections/mentors';
 import SyllabusSection from '@/components/sections/syllabus';
 import TestimonialsSection from '@/components/sections/testimonials';
+import FaqSection from '@/components/sections/faq';
 import ContactSection from '@/components/sections/contact';
 import Footer from '@/components/layout/footer';
 import ScrollToTop from '@/components/layout/scroll-to-top';
@@ -20,6 +21,7 @@ export default function Home() {
         <MentorsSection />
         <SyllabusSection />
         <TestimonialsSection />
+        <FaqSection />
         <ContactSection />
       </main>
       <Footer />
