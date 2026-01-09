@@ -4,17 +4,36 @@ import { getImageById } from '@/lib/placeholder-images';
 
 const mentorsData = [
   {
-    name: 'Dr. Elena Rodriguez',
-    title: 'Radióloga Especialista en Neuroimagen y Directora del Programa',
-    bio: 'La Dra. Rodriguez es una reconocida radióloga con más de 15 años de experiencia en neuroimagen. Su trabajo ha sido publicado en numerosas revistas internacionales y le apasiona formar a la nueva generación de especialistas en diagnóstico por imágenes.',
-    specialties: ['Resonancia Magnética Funcional', 'TC de Perfusión', 'Desarrollo de Investigación'],
+    name: 'Dr. Gonzalo Gómez',
+    title: 'Director Médico',
+    bio: 'Traumatólogo y ortopedista. Cirujano artroscopista. Especialista en Medicina del Deporte y Medicina del Trabajo.',
+    specialties: [
+      'Ex Director del Departamento Médico de Racing Club (Primera División)',
+      'Coordinador del Departamento Médico de Racing Club de Avellaneda',
+      'Ex médico de Copa Davis (Argentina): Equipo Argentino (1998–2000) y Médico de Equipo (2005–2006)',
+      'Consultor de Selecciones Nacionales de Básquet',
+      'Presidente de la Asociación Argentina de Cirugía de Hombro y Codo (2010–2011) y Presidente de la Sociedad Latinoamericana de Hombro y Codo (2022–2023)',
+      'Fundador y Director de Sportsmed (Centro de Traumatología y Medicina del Deporte, Buenos Aires), Sportmed Argentina y Sportsmed Academy (Centro de Educación Online)',
+      'Director del Fellowship en Traumatología del Deporte y Artroscopia (Sportsmed – Universidad UCES) y de la Diplomatura en Kinesiología del Deporte (UCES)',
+      'Director del Sports Medicine Bootcamp (Advanced Shoulder and Knee Course, Conmed Learning Center, Tampa – 2010–2025) y del Bootcamp de Medicina Regenerativa / Talleres Eco-Guiados / Rehabilitación (Rosario – 2023–2025)',
+      'Executive Committee del International Congress of Shoulder and Elbow Surgery (Buenos Aires 2019) y Director de Latin American Perspective (ICSES, Roma 2023)',
+      'Director de Sportsmed Academy Research Center',
+    ],
     imageId: 'mentor-1',
   },
   {
-    name: 'Dr. Carlos Vega',
-    title: 'Especialista en Imagen Cardiotorácica',
-    bio: 'El Dr. Vega es un pionero en el campo de la imagen cardíaca. Ha desarrollado nuevas técnicas para la evaluación de enfermedades coronarias mediante TC y RM. Es un mentor dedicado a la excelencia clínica y la innovación.',
-    specialties: ['Angio-TC Coronaria', 'Cardio-RM', 'Innovación Tecnológica'],
+    name: 'Dr. Agustín Marrero',
+    title: 'Director Académico',
+    bio: 'Especialista en Diagnóstico por Imágenes (Área Musculoesquelética)',
+    specialties: [
+      'Encargado del área de Diagnóstico por Imagen en Club Estudiantes de La Plata (2015–actualidad)',
+      'Miembro de la Radiological Society of North America (RSNA) (2015–actualidad)',
+      'Médico Staff en IMAXE (2014–actualidad)',
+      'Médico Especialista en Diagnóstico por Imágenes de lesiones deportivas en Diagmed (2013–actualidad)',
+      'Miembro del Capítulo de Musculoesquelético de la Sociedad Argentina de Radiología (2009–actualidad)',
+      'Miembro de la European Society of Radiology (2009–actualidad)',
+      'Médico Staff del Área Musculoesquelética en Diagnóstico Médico (2012–2013)',
+    ],
     imageId: 'mentor-2',
   },
 ];
@@ -56,12 +75,12 @@ export default function MentorsSection() {
                 <p className="mt-1 text-lg font-medium text-accent">{mentor.title}</p>
                 <p className="mt-4 text-base leading-7 text-muted-foreground">{mentor.bio}</p>
                 <div className="mt-6">
-                  <h4 className="font-headline text-lg font-semibold text-foreground">Especialidades</h4>
-                  <div className="mt-3 flex flex-wrap gap-2">
+                  <h4 className="font-headline text-lg font-semibold text-foreground">Antecedentes</h4>
+                  <ul className="mt-3 flex flex-col gap-2 list-disc pl-5">
                     {mentor.specialties.map((specialty) => (
-                      <Badge key={specialty} variant="secondary">{specialty}</Badge>
+                      <li key={specialty} className="text-base text-muted-foreground">{specialty}</li>
                     ))}
-                  </div>
+                  </ul>
                 </div>
               </div>
             </div>
