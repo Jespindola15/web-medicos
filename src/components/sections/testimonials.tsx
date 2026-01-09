@@ -22,10 +22,10 @@ const testimonials = [
 
 export default function TestimonialsSection() {
   return (
-    <section id="testimonials" className="bg-background py-20 sm:py-32">
+    <section id="testimonials" className="bg-background text-foreground py-20 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+          <h2 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
             Lo que Dicen Nuestros Fellows
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
@@ -34,7 +34,7 @@ export default function TestimonialsSection() {
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((item) => (
-            <Card key={item.name} className="flex flex-col">
+            <Card key={item.name} className="flex flex-col bg-card">
               <CardHeader className="flex flex-row items-center gap-4">
                 <Avatar>
                   <AvatarFallback>{item.avatar}</AvatarFallback>

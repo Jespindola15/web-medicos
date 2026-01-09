@@ -26,10 +26,10 @@ const features = [
 
 export default function AboutSection() {
   return (
-    <section id="about" className="bg-background py-20 sm:py-32">
+    <section id="about" className="bg-background text-foreground py-20 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+          <h2 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
             TU RITMO. TU TIEMPO. TU EXPERTICIA.
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
@@ -40,12 +40,12 @@ export default function AboutSection() {
           {features.map((feature) => (
             <Card key={feature.title} className="text-center bg-card">
               <CardHeader>
-                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-accent/10">
+                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
                   {feature.icon}
                 </div>
               </CardHeader>
               <CardContent className="flex flex-col gap-2">
-                <h3 className="font-headline text-xl font-semibold text-foreground">{feature.title}</h3>
+                <h3 className="font-headline text-xl font-semibold text-card-foreground">{feature.title}</h3>
                 <p className="text-base text-muted-foreground">{feature.description}</p>
               </CardContent>
             </Card>

@@ -45,10 +45,10 @@ const mentors = mentorsData.map(mentor => ({
 
 export default function MentorsSection() {
   return (
-    <section id="mentors" className="bg-background py-20 sm:py-32">
+    <section id="mentors" className="bg-background text-foreground py-20 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+          <h2 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
             Aprende de los Mejores
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
@@ -71,11 +71,11 @@ export default function MentorsSection() {
                 )}
               </div>
               <div className="md:col-span-2">
-                <h3 className="font-headline text-3xl font-bold text-foreground">{mentor.name}</h3>
+                <h3 className="font-headline text-3xl font-bold">{mentor.name}</h3>
                 <p className="mt-1 text-lg font-medium text-accent">{mentor.title}</p>
                 <p className="mt-4 text-base leading-7 text-muted-foreground">{mentor.bio}</p>
                 <div className="mt-6">
-                  <h4 className="font-headline text-lg font-semibold text-foreground">Antecedentes</h4>
+                  <h4 className="font-headline text-lg font-semibold">Antecedentes</h4>
                   <ul className="mt-3 flex flex-col gap-2 list-disc pl-5">
                     {mentor.specialties.map((specialty) => (
                       <li key={specialty} className="text-base text-muted-foreground">{specialty}</li>

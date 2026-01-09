@@ -25,22 +25,22 @@ const faqItems = [
 
 export default function FaqSection() {
   return (
-    <section id="faq" className="bg-secondary py-20 sm:py-32">
+    <section id="faq" className="bg-primary text-primary-foreground py-20 sm:py-32">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-24">
           <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-            <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+            <h2 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
               Preguntas Frecuentes
             </h2>
           </div>
           <div>
             <Accordion type="single" collapsible className="w-full" defaultValue="item-1">
               {faqItems.map((item) => (
-                <AccordionItem key={item.value} value={item.value}>
-                  <AccordionTrigger className="text-left font-headline text-lg hover:no-underline">
+                <AccordionItem key={item.value} value={item.value} className="border-b-primary-foreground/20">
+                  <AccordionTrigger className="text-left font-headline text-lg hover:no-underline text-primary-foreground">
                     {item.title}
                   </AccordionTrigger>
-                  <AccordionContent className="text-base text-muted-foreground">
+                  <AccordionContent className="text-base text-primary-foreground/80">
                     {item.content}
                   </AccordionContent>
                 </AccordionItem>
