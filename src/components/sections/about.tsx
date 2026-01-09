@@ -1,26 +1,26 @@
-import { Camera, Users, Star, Award } from 'lucide-react';
+import { BrainCircuit, Users, Star, Award } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const features = [
   {
-    icon: <Camera className="h-8 w-8 text-accent" />,
-    title: 'Domina Tu Oficio',
-    description: 'Recibe formación intensiva en técnicas avanzadas de fotografía, desde la composición hasta el post-procesamiento.',
+    icon: <BrainCircuit className="h-8 w-8 text-accent" />,
+    title: 'Domina tu Especialidad',
+    description: 'Recibe formación intensiva en técnicas avanzadas de diagnóstico por imágenes, desde resonancia magnética hasta tomografía computarizada.',
   },
   {
     icon: <Users className="h-8 w-8 text-accent" />,
     title: 'Mentoría de Clase Mundial',
-    description: 'Aprende y conecta con fotógrafos galardonados y pioneros de la industria.',
+    description: 'Aprende y colabora con radiólogos de renombre y pioneros en la industria médica.',
   },
   {
     icon: <Award className="h-8 w-8 text-accent" />,
     title: 'Oportunidades de Carrera',
-    description: 'Accede a exposiciones exclusivas, publicaciones y eventos de networking para lanzar tu carrera.',
+    description: 'Accede a rotaciones en hospitales de prestigio, publicaciones en revistas científicas y eventos de networking.',
   },
   {
     icon: <Star className="h-8 w-8 text-accent" />,
-    title: 'Muestra tu Trabajo',
-    description: 'Concluye la beca con una exposición colectiva curada profesionalmente en una galería de prestigio.',
+    title: 'Presenta tu Investigación',
+    description: 'Concluye el fellowship con la presentación de un proyecto de investigación en un congreso nacional.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function AboutSection() {
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Una Beca para el Futuro de la Imagen
+            Un Fellowship para el Futuro del Diagnóstico
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            La Beca Imagen es una experiencia transformadora diseñada para empoderar a fotógrafos emergentes. Proveemos las herramientas, la mentoría y la comunidad para ayudarte a desarrollar una voz visual única y construir una carrera sostenible en las artes.
+            El Fellowship en Diagnóstico por Imágenes es una experiencia transformadora diseñada para empoderar a médicos especialistas. Proveemos las herramientas, la mentoría y la red de contactos para ayudarte a desarrollar una pericia clínica única y construir una carrera exitosa.
           </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">

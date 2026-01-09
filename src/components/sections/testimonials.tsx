@@ -4,19 +4,19 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    name: 'Sara L.',
+    name: 'Dra. Sara L.',
     avatar: 'SL',
-    testimonial: 'La Beca Imagen fue una experiencia que cambió mi vida. La mentoría fue invaluable y crecí mucho como artista. ¡No puedo recomendarlo lo suficiente!',
+    testimonial: 'El fellowship fue una experiencia que cambió mi carrera. La mentoría fue invaluable y crecí enormemente como especialista. ¡No puedo recomendarlo lo suficiente!',
   },
   {
-    name: 'Miguel B.',
+    name: 'Dr. Miguel B.',
     avatar: 'MB',
-    testimonial: 'Llegué con una pasión por la fotografía y me fui con una carrera. Las conexiones y habilidades que obtuve no tienen precio.',
+    testimonial: 'Llegué con una base sólida en radiología y me fui con una subespecialidad. Las conexiones y habilidades que obtuve no tienen precio.',
   },
   {
-    name: 'Carla T.',
+    name: 'Dra. Carla T.',
     avatar: 'CT',
-    testimonial: 'Un programa increíblemente intensivo y gratificante. Empujó mis límites creativos y me ayudó a encontrar mi voz única.',
+    testimonial: 'Un programa increíblemente intensivo y gratificante. Empujó mis límites diagnósticos y me ayudó a refinar mi enfoque clínico.',
   },
 ];
 
@@ -26,10 +26,10 @@ export default function TestimonialsSection() {
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Lo que Dicen Nuestros Becarios
+            Lo que Dicen Nuestros Fellows
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            Escucha directamente a los artistas que han experimentado el poder transformador de la Beca Imagen.
+            Escucha directamente a los médicos que han experimentado el poder transformador de nuestro fellowship.
           </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

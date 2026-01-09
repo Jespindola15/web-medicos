@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, Camera } from "lucide-react";
+import { Menu, Stethoscope } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
@@ -54,9 +54,9 @@ export default function Header() {
     >
       <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
         <a href="#home" onClick={handleScrollTo('#home')} className="flex items-center gap-2">
-          <Camera className="h-6 w-6 text-primary" />
+          <Stethoscope className="h-6 w-6 text-primary" />
           <span className="font-headline text-xl font-semibold text-foreground">
-            Imagen
+            Fellowship DxI
           </span>
         </a>
         <nav className="hidden md:flex items-center gap-6">
@@ -86,9 +86,9 @@ export default function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between border-b pb-4">
                    <a href="#home" onClick={handleScrollTo('#home')} className="flex items-center gap-2">
-                    <Camera className="h-6 w-6 text-primary" />
+                    <Stethoscope className="h-6 w-6 text-primary" />
                     <span className="font-headline text-xl font-semibold text-foreground">
-                      Imagen
+                      Fellowship DxI
                     </span>
                   </a>
                 </div>

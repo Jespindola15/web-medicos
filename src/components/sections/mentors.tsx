@@ -4,17 +4,17 @@ import { getImageById } from '@/lib/placeholder-images';
 
 const mentorsData = [
   {
-    name: 'Elena Rodriguez',
-    title: 'Fotógrafa de Retratos y Directora del Programa',
-    bio: 'Elena es una galardonada fotógrafa de retratos cuyo trabajo ha aparecido en publicaciones internacionales. Con más de 15 años de experiencia, le apasiona ayudar a los artistas emergentes a encontrar su voz y navegar por el lado comercial de la fotografía.',
-    specialties: ['Retratos', 'Iluminación de Estudio', 'Desarrollo de Negocios'],
+    name: 'Dr. Elena Rodriguez',
+    title: 'Radióloga Especialista en Neuroimagen y Directora del Programa',
+    bio: 'La Dra. Rodriguez es una reconocida radióloga con más de 15 años de experiencia en neuroimagen. Su trabajo ha sido publicado en numerosas revistas internacionales y le apasiona formar a la nueva generación de especialistas en diagnóstico por imágenes.',
+    specialties: ['Resonancia Magnética Funcional', 'TC de Perfusión', 'Desarrollo de Investigación'],
     imageId: 'mentor-1',
   },
   {
-    name: 'Marcus Chen',
-    title: 'Especialista en Paisajes y Naturaleza',
-    bio: 'Marcus es un fotógrafo de paisajes y conservacionista que ha viajado por el mundo documentando la belleza natural de nuestro planeta. Su trabajo se centra en la narración de historias a través de imágenes impactantes, abogando por la conciencia ambiental.',
-    specialties: ['Fotografía de Paisajes', 'Fotoperiodismo', 'Técnicas de Post-procesamiento'],
+    name: 'Dr. Carlos Vega',
+    title: 'Especialista en Imagen Cardiotorácica',
+    bio: 'El Dr. Vega es un pionero en el campo de la imagen cardíaca. Ha desarrollado nuevas técnicas para la evaluación de enfermedades coronarias mediante TC y RM. Es un mentor dedicado a la excelencia clínica y la innovación.',
+    specialties: ['Angio-TC Coronaria', 'Cardio-RM', 'Innovación Tecnológica'],
     imageId: 'mentor-2',
   },
 ];
@@ -33,7 +33,7 @@ export default function MentorsSection() {
             Aprende de los Mejores
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            Nuestros mentores son profesionales consumados dedicados a fomentar la próxima generación de talentos. Proporcionan orientación personalizada, críticas y valiosos conocimientos de la industria.
+            Nuestros mentores son profesionales consumados dedicados a fomentar la próxima generación de talentos. Proporcionan orientación personalizada, críticas constructivas y valiosos conocimientos de la industria.
           </p>
         </div>
         <div className="mt-20 space-y-16">

@@ -20,10 +20,10 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-primary/70" />
       <div className="relative z-10 max-w-4xl px-4">
         <h1 className="font-headline text-5xl font-bold tracking-tight text-primary-foreground md:text-7xl">
-          Descubre Tu Visión
+          Avanza en Diagnóstico por Imágenes
         </h1>
         <p className="mt-6 text-lg leading-8 text-primary-foreground/90 md:text-xl">
-          Únete a la Beca Imagen, un programa exclusivo para la próxima generación de narradores visuales. Perfecciona tu oficio, conecta con líderes de la industria y lanza tu carrera.
+          Únete a nuestro fellowship, un programa exclusivo para la próxima generación de especialistas en radiología. Perfecciona tus habilidades, aprende de líderes en el campo y avanza en tu carrera médica.
         </p>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-x-6">
           <Button size="lg" asChild>

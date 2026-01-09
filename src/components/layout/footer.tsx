@@ -1,4 +1,4 @@
-import { Camera, Twitter, Instagram, Linkedin } from 'lucide-react';
+import { Stethoscope, Twitter, Instagram, Linkedin } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Footer() {
@@ -7,13 +7,13 @@ export default function Footer() {
       <div className="container mx-auto max-w-7xl px-4 py-8 md:px-6">
         <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
           <div className="flex items-center gap-2">
-            <Camera className="h-6 w-6 text-primary" />
+            <Stethoscope className="h-6 w-6 text-primary" />
             <span className="font-headline text-xl font-semibold text-foreground">
-              Beca Imagen
+              Fellowship DxI
             </span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Beca Imagen. Todos los derechos reservados.
+            © {new Date().getFullYear()} Fellowship DxI. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4">
             <Link href="#" aria-label="Twitter">

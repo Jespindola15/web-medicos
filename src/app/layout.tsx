@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Beca Imagen',
-  description: 'Una prestigiosa beca para fotógrafos y artistas visuales aspirantes.',
+  title: 'Fellowship en Diagnóstico por Imágenes',
+  description: 'Un prestigioso fellowship para médicos que buscan especializarse en diagnóstico por imágenes.',
 };
 
 export default function RootLayout({
