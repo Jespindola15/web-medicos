@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { href: "#about", label: "About" },
   { href: "#mentors", label: "Mentors" },
   { href: "#syllabus", label: "Syllabus" },
-  { href: "#gallery", label: "Gallery" },
+  { href: "#testimonials", label: "Testimonials" },
 ];
 
 export default function Header() {

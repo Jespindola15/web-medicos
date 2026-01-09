@@ -3,7 +3,7 @@ import HeroSection from '@/components/sections/hero';
 import AboutSection from '@/components/sections/about';
 import MentorsSection from '@/components/sections/mentors';
 import SyllabusSection from '@/components/sections/syllabus';
-import GallerySection from '@/components/sections/gallery';
+import TestimonialsSection from '@/components/sections/testimonials';
 import ContactSection from '@/components/sections/contact';
 import Footer from '@/components/layout/footer';
 
@@ -16,7 +16,7 @@ export default function Home() {
         <AboutSection />
         <MentorsSection />
         <SyllabusSection />
-        <GallerySection />
+        <TestimonialsSection />
         <ContactSection />
       </main>
       <Footer />
