@@ -4,23 +4,23 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 const features = [
   {
     icon: <Camera className="h-8 w-8 text-accent" />,
-    title: 'Master Your Craft',
-    description: 'Receive intensive training on advanced photography techniques, from composition to post-processing.',
+    title: 'Domina Tu Oficio',
+    description: 'Recibe formación intensiva en técnicas avanzadas de fotografía, desde la composición hasta el post-procesamiento.',
   },
   {
     icon: <Users className="h-8 w-8 text-accent" />,
-    title: 'World-Class Mentorship',
-    description: 'Learn from and connect with award-winning photographers and industry pioneers.',
+    title: 'Mentoría de Clase Mundial',
+    description: 'Aprende y conecta con fotógrafos galardonados y pioneros de la industria.',
   },
   {
     icon: <Award className="h-8 w-8 text-accent" />,
-    title: 'Career Opportunities',
-    description: 'Gain access to exclusive exhibitions, publications, and networking events to launch your career.',
+    title: 'Oportunidades de Carrera',
+    description: 'Accede a exposiciones exclusivas, publicaciones y eventos de networking para lanzar tu carrera.',
   },
   {
     icon: <Star className="h-8 w-8 text-accent" />,
-    title: 'Showcase Your Work',
-    description: 'Conclude the fellowship with a professionally curated group exhibition at a prestigious gallery.',
+    title: 'Muestra tu Trabajo',
+    description: 'Concluye la beca con una exposición colectiva curada profesionalmente en una galería de prestigio.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function AboutSection() {
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            A Fellowship for the Future of Imagery
+            Una Beca para el Futuro de la Imagen
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            The Imagen Fellowship is a transformative experience designed to empower emerging photographers. We provide the tools, mentorship, and community to help you develop a unique visual voice and build a sustainable career in the arts.
+            La Beca Imagen es una experiencia transformadora diseñada para empoderar a fotógrafos emergentes. Proveemos las herramientas, la mentoría y la comunidad para ayudarte a desarrollar una voz visual única y construir una carrera sostenible en las artes.
           </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">

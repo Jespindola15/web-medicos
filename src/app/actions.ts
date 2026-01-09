@@ -3,9 +3,9 @@
 import { z } from "zod";
 
 const contactSchema = z.object({
-  name: z.string().trim().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Please enter a valid email." }),
-  message: z.string().trim().min(10, { message: "Message must be at least 10 characters." }),
+  name: z.string().trim().min(2, { message: "El nombre debe tener al menos 2 caracteres." }),
+  email: z.string().email({ message: "Por favor, introduce un correo electrónico válido." }),
+  message: z.string().trim().min(10, { message: "El mensaje debe tener al menos 10 caracteres." }),
 });
 
 export type FormState = {
@@ -28,7 +28,7 @@ export async function submitContactForm(prevState: FormState, formData: FormData
   if (!validatedFields.success) {
     return {
       errors: validatedFields.error.flatten().fieldErrors,
-      message: 'Please correct the errors and try again.',
+      message: 'Por favor, corrige los errores e inténtalo de nuevo.',
       success: false,
     };
   }
@@ -36,10 +36,10 @@ export async function submitContactForm(prevState: FormState, formData: FormData
   // Simulate a delay
   await new Promise(resolve => setTimeout(resolve, 1000));
 
-  console.log('Form submitted successfully:', validatedFields.data);
+  console.log('Formulario enviado con éxito:', validatedFields.data);
 
   return {
-    message: "Thank you for your message! We'll get back to you soon.",
+    message: "¡Gracias por tu mensaje! Nos pondremos en contacto contigo pronto.",
     success: true,
   };
 }

@@ -18,7 +18,7 @@ function SubmitButton() {
   const { pending } = useFormStatus();
   return (
     <Button type="submit" disabled={pending} size="lg" className="w-full lg:w-auto">
-      {pending ? "Sending..." : "Send Message"}
+      {pending ? "Enviando..." : "Enviar Mensaje"}
     </Button>
   );
 }
@@ -32,7 +32,7 @@ export default function ContactSection() {
     if (state.message) {
       if (state.success) {
         toast({
-          title: "Success!",
+          title: "¡Éxito!",
           description: state.message,
         });
         formRef.current?.reset();
@@ -51,10 +51,10 @@ export default function ContactSection() {
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Get in Touch
+            Ponte en Contacto
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            Have questions or ready to apply? Fill out the form below, and our team will get back to you shortly.
+            ¿Tienes preguntas o estás listo para aplicar? Rellena el formulario a continuación y nuestro equipo se pondrá en contacto contigo en breve.
           </p>
         </div>
         <div className="mx-auto mt-16 max-w-2xl">
@@ -64,7 +64,7 @@ export default function ContactSection() {
                 id="name"
                 name="name"
                 type="text"
-                placeholder="Your Name"
+                placeholder="Tu Nombre"
                 aria-describedby="name-error"
                 required
                 className="h-12"
@@ -80,7 +80,7 @@ export default function ContactSection() {
                 id="email"
                 name="email"
                 type="email"
-                placeholder="Your Email"
+                placeholder="Tu Correo Electrónico"
                 aria-describedby="email-error"
                 required
                  className="h-12"
@@ -95,7 +95,7 @@ export default function ContactSection() {
               <Textarea
                 id="message"
                 name="message"
-                placeholder="Your Message"
+                placeholder="Tu Mensaje"
                 rows={6}
                 aria-describedby="message-error"
                 required

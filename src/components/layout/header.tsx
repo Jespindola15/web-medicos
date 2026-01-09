@@ -8,10 +8,10 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
-  { href: "#about", label: "About" },
-  { href: "#mentors", label: "Mentors" },
-  { href: "#syllabus", label: "Syllabus" },
-  { href: "#testimonials", label: "Testimonials" },
+  { href: "#about", label: "Sobre Nosotros" },
+  { href: "#mentors", label: "Mentores" },
+  { href: "#syllabus", label: "Plan de Estudios" },
+  { href: "#testimonials", label: "Testimonios" },
 ];
 
 export default function Header() {
@@ -72,7 +72,7 @@ export default function Header() {
           ))}
         </nav>
         <div className="hidden md:flex items-center gap-4">
-          <Button onClick={handleButtonClick('#contact')}>Apply Now</Button>
+          <Button onClick={handleButtonClick('#contact')}>Aplica Ahora</Button>
         </div>
         <div className="md:hidden">
           <Sheet open={open} onOpenChange={setOpen}>
@@ -105,7 +105,7 @@ export default function Header() {
                   ))}
                 </nav>
                 <div className="mt-auto">
-                    <Button className="w-full" onClick={handleButtonClick('#contact')}>Apply Now</Button>
+                    <Button className="w-full" onClick={handleButtonClick('#contact')}>Aplica Ahora</Button>
                 </div>
               </div>
             </SheetContent>

@@ -4,19 +4,19 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    name: 'Sarah L.',
+    name: 'Sara L.',
     avatar: 'SL',
-    testimonial: 'The Imagen Fellowship was a life-changing experience. The mentorship was invaluable, and I grew so much as an artist. I can\'t recommend it enough!',
+    testimonial: 'La Beca Imagen fue una experiencia que cambió mi vida. La mentoría fue invaluable y crecí mucho como artista. ¡No puedo recomendarlo lo suficiente!',
   },
   {
-    name: 'Michael B.',
+    name: 'Miguel B.',
     avatar: 'MB',
-    testimonial: 'I came in with a passion for photography and left with a career. The connections and skills I gained are priceless.',
+    testimonial: 'Llegué con una pasión por la fotografía y me fui con una carrera. Las conexiones y habilidades que obtuve no tienen precio.',
   },
   {
-    name: 'Chloe T.',
+    name: 'Carla T.',
     avatar: 'CT',
-    testimonial: 'An incredibly intensive and rewarding program. It pushed my creative boundaries and helped me find my unique voice.',
+    testimonial: 'Un programa increíblemente intensivo y gratificante. Empujó mis límites creativos y me ayudó a encontrar mi voz única.',
   },
 ];
 
@@ -26,10 +26,10 @@ export default function TestimonialsSection() {
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            What Our Fellows Are Saying
+            Lo que Dicen Nuestros Becarios
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            Hear directly from the artists who have experienced the transformative power of the Imagen Fellowship.
+            Escucha directamente a los artistas que han experimentado el poder transformador de la Beca Imagen.
           </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

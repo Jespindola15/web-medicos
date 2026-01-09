@@ -20,17 +20,17 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-primary/70" />
       <div className="relative z-10 max-w-4xl px-4">
         <h1 className="font-headline text-5xl font-bold tracking-tight text-primary-foreground md:text-7xl">
-          Discover Your Vision
+          Descubre Tu Visión
         </h1>
         <p className="mt-6 text-lg leading-8 text-primary-foreground/90 md:text-xl">
-          Join the Imagen Fellowship, an exclusive program for the next generation of visual storytellers. Refine your craft, connect with industry leaders, and launch your career.
+          Únete a la Beca Imagen, un programa exclusivo para la próxima generación de narradores visuales. Perfecciona tu oficio, conecta con líderes de la industria y lanza tu carrera.
         </p>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-x-6">
           <Button size="lg" asChild>
-            <a href="#contact">Apply Now</a>
+            <a href="#contact">Aplica Ahora</a>
           </Button>
           <Button size="lg" variant="outline" className="border-primary-foreground bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary" asChild>
-            <a href="#about">Learn More</a>
+            <a href="#about">Aprende Más</a>
           </Button>
         </div>
       </div>

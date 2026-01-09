@@ -9,11 +9,11 @@ export default function Footer() {
           <div className="flex items-center gap-2">
             <Camera className="h-6 w-6 text-primary" />
             <span className="font-headline text-xl font-semibold text-foreground">
-              Imagen Fellowship
+              Beca Imagen
             </span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Imagen Fellowship. All rights reserved.
+            © {new Date().getFullYear()} Beca Imagen. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4">
             <Link href="#" aria-label="Twitter">

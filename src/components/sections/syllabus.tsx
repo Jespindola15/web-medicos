@@ -3,23 +3,23 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 const syllabusItems = [
   {
     value: 'item-1',
-    title: 'Weeks 1-2: Foundations of Light & Composition',
-    content: 'Explore the fundamental principles of light, shadow, and color. Master classic and contemporary compositional techniques to create more impactful images.',
+    title: 'Semanas 1-2: Fundamentos de Luz y Composición',
+    content: 'Explora los principios fundamentales de la luz, la sombra y el color. Domina técnicas de composición clásicas y contemporáneas para crear imágenes más impactantes.',
   },
   {
     value: 'item-2',
-    title: 'Weeks 3-4: The Art of Storytelling',
-    content: 'Learn how to construct a visual narrative. Develop a personal project from concept to a cohesive body of work. Focus on sequencing, editing, and presentation.',
+    title: 'Semanas 3-4: El Arte de Contar Historias',
+    content: 'Aprende a construir una narrativa visual. Desarrolla un proyecto personal desde el concepto hasta un cuerpo de trabajo cohesivo. Enfócate en la secuenciación, edición y presentación.',
   },
   {
     value: 'item-3',
-    title: 'Weeks 5-6: Advanced Post-Processing',
-    content: 'Dive deep into professional editing workflows using Adobe Lightroom and Photoshop. Learn advanced retouching, color grading, and print preparation.',
+    title: 'Semanas 5-6: Post-procesamiento Avanzado',
+    content: 'Sumérgete en flujos de trabajo de edición profesional con Adobe Lightroom y Photoshop. Aprende retoque avanzado, gradación de color y preparación para impresión.',
   },
   {
     value: 'item-4',
-    title: 'Weeks 7-8: Building a Professional Practice',
-    content: 'Understand the business of photography. Topics include portfolio development, marketing, client relations, grant writing, and gallery representation.',
+    title: 'Semanas 7-8: Construyendo una Práctica Profesional',
+    content: 'Comprende el negocio de la fotografía. Los temas incluyen desarrollo de portafolio, marketing, relaciones con clientes, redacción de subvenciones y representación en galerías.',
   },
 ];
 
@@ -30,10 +30,10 @@ export default function SyllabusSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-24">
           <div className="lg:pr-8">
             <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-              Curriculum Overview
+              Resumen del Plan de Estudios
             </h2>
             <p className="mt-6 text-lg leading-8 text-muted-foreground">
-              Our 8-week intensive program is structured to build your skills progressively, from technical mastery to conceptual development and professional readiness.
+              Nuestro programa intensivo de 8 semanas está estructurado para desarrollar tus habilidades progresivamente, desde el dominio técnico hasta el desarrollo conceptual y la preparación profesional.
             </p>
           </div>
           <div>
