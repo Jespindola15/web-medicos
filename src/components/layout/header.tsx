@@ -56,7 +56,7 @@ export default function Header() {
         <a href="#home" onClick={handleScrollTo('#home')} className="flex items-center gap-2">
           <Stethoscope className="h-6 w-6 text-primary" />
           <span className="font-headline text-xl font-semibold text-foreground">
-            Fellowship DxI
+            SportmedAcademy
           </span>
         </a>
         <nav className="hidden md:flex items-center gap-6">
@@ -88,7 +88,7 @@ export default function Header() {
                    <a href="#home" onClick={handleScrollTo('#home')} className="flex items-center gap-2">
                     <Stethoscope className="h-6 w-6 text-primary" />
                     <span className="font-headline text-xl font-semibold text-foreground">
-                      Fellowship DxI
+                      SportmedAcademy
                     </span>
                   </a>
                 </div>

@@ -9,11 +9,11 @@ export default function Footer() {
           <div className="flex items-center gap-2">
             <Stethoscope className="h-6 w-6 text-primary" />
             <span className="font-headline text-xl font-semibold text-foreground">
-              Fellowship DxI
+              SportmedAcademy
             </span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Fellowship DxI. Todos los derechos reservados.
+            © {new Date().getFullYear()} SportmedAcademy. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4">
             <Link href="#" aria-label="Twitter">
