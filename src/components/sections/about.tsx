@@ -38,7 +38,7 @@ export default function AboutSection() {
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-2">
           {features.map((feature) => (
-            <Card key={feature.title} className="text-center bg-card">
+            <Card key={feature.title} className="text-center bg-card transition-transform duration-300 hover:scale-105 hover:shadow-xl">
               <CardHeader>
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
                   {feature.icon}
