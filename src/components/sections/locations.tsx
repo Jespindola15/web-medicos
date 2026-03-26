@@ -1,7 +1,5 @@
 
-import { MapPin, Clock, Map as MapIcon } from 'lucide-react';
-import Image from 'next/image';
-import { getImageById } from '@/lib/placeholder-images';
+import { MapPin, Clock } from 'lucide-react';
 
 const locations = [
   {
@@ -9,18 +7,18 @@ const locations = [
     address: "Av. Libertador 1234, Consultorio 5B",
     city: "Buenos Aires, Argentina",
     hours: "Lun a Vie: 09:00 - 18:00",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.218841531834!2d-58.4261466!3d-34.5745912!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb59c771eb933%3A0x6b31480c5d7a45!2sAv.%20del%20Libertador%201234%2C%20C1425%20CABA!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar"
   },
   {
     name: "Centro Deportivo Integral",
     address: "Calle Falsa 456, Piso 2",
     city: "Buenos Aires, Argentina",
     hours: "Sábados: 09:00 - 13:00",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.016887868367!2d-58.3815571!3d-34.6037389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4aa9ad497743ad45%3A0x413c745299f8a2!2sObelisco!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar"
   }
 ];
 
 export default function LocationsSection() {
-  const mapImage = getImageById('map-placeholder');
-
   return (
     <section id="locations" className="py-24 bg-white">
       <div className="container mx-auto px-4 md:px-6">
@@ -51,25 +49,18 @@ export default function LocationsSection() {
             ))}
           </div>
           
-          <div className="relative group">
-            <div className="absolute -inset-2 bg-primary/10 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-            <div className="relative aspect-video rounded-2xl overflow-hidden border-4 border-white shadow-xl">
-              {mapImage && (
-                <Image 
-                  src={mapImage.imageUrl}
-                  alt="Ubicación en mapa"
-                  fill
-                  className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
-                  data-ai-hint="map"
-                />
-              )}
-              <div className="absolute inset-0 bg-primary/10 flex items-center justify-center">
-                <div className="bg-white px-6 py-3 rounded-full shadow-lg flex items-center gap-2 cursor-pointer hover:scale-105 transition-transform">
-                  <MapIcon className="w-5 h-5 text-primary" />
-                  <span className="font-bold">Ver en Google Maps</span>
-                </div>
-              </div>
-            </div>
+          <div className="relative h-[400px] lg:h-full min-h-[400px] rounded-3xl overflow-hidden border-4 border-white shadow-xl">
+            <iframe 
+              src={locations[0].mapUrl}
+              width="100%" 
+              height="100%" 
+              style={{ border: 0 }} 
+              allowFullScreen={true} 
+              loading="lazy" 
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Ubicación de la clínica"
+              className="grayscale contrast-125 opacity-90 hover:grayscale-0 transition-all duration-700"
+            ></iframe>
           </div>
         </div>
       </div>
