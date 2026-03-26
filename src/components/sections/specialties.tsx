@@ -1,4 +1,3 @@
-
 import { Activity, Scissors, Target, RefreshCcw, Bone, Stethoscope } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -37,10 +36,10 @@ const specialties = [
 
 export default function SpecialtiesSection() {
   return (
-    <section id="specialties" className="py-24 bg-white">
+    <section id="specialties" className="py-24 bg-slate-50/50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-4 mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold tracking-tight">Especialidades</h2>
+          <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-primary">Especialidades</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Soluciones médicas especializadas diseñadas para cada tipo de necesidad traumatológica.
           </p>
@@ -48,14 +47,14 @@ export default function SpecialtiesSection() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {specialties.map((item, index) => (
-            <Card key={index} className="group border-none shadow-sm bg-slate-50/50 hover:bg-white hover:shadow-xl transition-all duration-300">
+            <Card key={index} className="group border-none shadow-md bg-white hover:bg-white hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 rounded-2xl overflow-hidden">
               <CardContent className="p-8 space-y-4">
-                <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm group-hover:bg-primary transition-colors duration-300">
+                <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center shadow-sm group-hover:bg-primary transition-colors duration-300">
                   <div className="transition-colors duration-300">
                     {item.icon}
                   </div>
                 </div>
-                <h3 className="text-xl font-bold pt-2">{item.title}</h3>
+                <h3 className="text-xl font-bold pt-2 text-foreground group-hover:text-primary transition-colors">{item.title}</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   {item.description}
                 </p>

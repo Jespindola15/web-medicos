@@ -1,4 +1,3 @@
-
 import { MapPin, Clock } from 'lucide-react';
 
 const locations = [
@@ -20,22 +19,22 @@ const locations = [
 
 export default function LocationsSection() {
   return (
-    <section id="locations" className="py-24 bg-white">
+    <section id="locations" className="py-24 bg-slate-50/50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-4 mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold tracking-tight">Lugares de atención</h2>
+          <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-primary">Lugares de atención</h2>
           <div className="w-20 h-1.5 bg-primary mx-auto rounded-full"></div>
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div className="space-y-6">
             {locations.map((loc, index) => (
-              <div key={index} className="bg-slate-50 p-8 rounded-2xl border border-slate-100 flex flex-col md:flex-row gap-6 items-start">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+              <div key={index} className="bg-white p-8 rounded-3xl shadow-lg border border-slate-100 flex flex-col md:flex-row gap-6 items-start hover:shadow-xl transition-all duration-300">
+                <div className="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center flex-shrink-0">
                   <MapPin className="w-6 h-6 text-primary" />
                 </div>
                 <div className="space-y-3">
-                  <h4 className="text-xl font-bold">{loc.name}</h4>
+                  <h4 className="text-xl font-bold text-foreground">{loc.name}</h4>
                   <div className="space-y-1">
                     <p className="text-muted-foreground">{loc.address}</p>
                     <p className="text-muted-foreground">{loc.city}</p>
@@ -49,7 +48,7 @@ export default function LocationsSection() {
             ))}
           </div>
           
-          <div className="relative h-[400px] lg:h-full min-h-[400px] rounded-3xl overflow-hidden border-4 border-white shadow-xl">
+          <div className="relative h-[400px] lg:h-full min-h-[400px] rounded-[2.5rem] overflow-hidden border-8 border-white shadow-2xl">
             <iframe 
               src={locations[0].mapUrl}
               width="100%" 
@@ -59,7 +58,7 @@ export default function LocationsSection() {
               loading="lazy" 
               referrerPolicy="no-referrer-when-downgrade"
               title="Ubicación de la clínica"
-              className="grayscale contrast-125 opacity-90 hover:grayscale-0 transition-all duration-700"
+              className="grayscale contrast-110 opacity-90 hover:grayscale-0 transition-all duration-700"
             ></iframe>
           </div>
         </div>
