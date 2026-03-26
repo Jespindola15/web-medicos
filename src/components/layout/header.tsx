@@ -2,9 +2,16 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Menu, X, Phone } from "lucide-react";
+import { Menu, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 
 const NAV_LINKS = [
   { href: "#about", label: "Sobre mí" },
@@ -16,7 +23,7 @@ const NAV_LINKS = [
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -30,9 +37,16 @@ export default function Header() {
     e.preventDefault();
     const element = document.querySelector(href);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      const offset = 80; // Altura aproximada del header
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
     }
-    setMobileMenuOpen(false);
+    setIsOpen(false);
   };
 
   return (
@@ -40,7 +54,7 @@ export default function Header() {
       className={cn(
         "fixed top-0 z-50 w-full transition-all duration-300",
         isScrolled
-          ? "bg-white/80 backdrop-blur-md border-b py-3"
+          ? "bg-white/90 backdrop-blur-md border-b py-3 shadow-sm"
           : "bg-transparent py-5"
       )}
     >
@@ -48,12 +62,12 @@ export default function Header() {
         <a 
           href="#home" 
           onClick={handleScrollTo('#home')}
-          className="text-xl font-bold tracking-tight text-primary flex items-center gap-2"
+          className="text-xl font-bold tracking-tight text-primary flex items-center gap-2 group"
         >
-          <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+          <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center transition-transform group-hover:scale-110">
             <span className="text-white text-lg font-bold">JP</span>
           </div>
-          <span className="hidden sm:inline">Dr. Juan Pérez</span>
+          <span className="text-foreground transition-colors">Dr. Juan Pérez</span>
         </a>
 
         {/* Desktop Nav */}
@@ -68,41 +82,53 @@ export default function Header() {
               {link.label}
             </a>
           ))}
-          <Button onClick={handleScrollTo('#contact')} size="sm" className="gap-2">
+          <Button onClick={handleScrollTo('#contact')} size="sm" className="gap-2 rounded-full">
             <Phone className="w-4 h-4" />
             Turnos
           </Button>
         </nav>
 
-        {/* Mobile Toggle */}
-        <button
-          className="lg:hidden p-2 text-foreground"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? <X /> : <Menu />}
-        </button>
-      </div>
-
-      {/* Mobile Menu */}
-      <div className={cn(
-        "lg:hidden fixed inset-0 z-40 bg-white pt-20 px-6 transition-transform duration-300",
-        mobileMenuOpen ? "translate-x-0" : "translate-x-full"
-      )}>
-        <nav className="flex flex-col gap-6">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={handleScrollTo(link.href)}
-              className="text-lg font-semibold text-foreground border-b pb-2"
-            >
-              {link.label}
-            </a>
-          ))}
-          <Button onClick={handleScrollTo('#contact')} className="w-full mt-4">
-            Contactar por WhatsApp
-          </Button>
-        </nav>
+        {/* Mobile Nav via Sheet */}
+        <div className="lg:hidden">
+          <Sheet open={isOpen} onOpenChange={setIsOpen}>
+            <SheetTrigger asChild>
+              <Button variant="ghost" size="icon" className="text-foreground hover:bg-primary/10">
+                <Menu className="h-6 w-6" />
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="right" className="w-[300px] sm:w-[400px] border-l-primary/10">
+              <SheetHeader className="border-b pb-4">
+                <SheetTitle className="text-left flex items-center gap-2">
+                  <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+                    <span className="text-white text-lg font-bold">JP</span>
+                  </div>
+                  Dr. Juan Pérez
+                </SheetTitle>
+              </SheetHeader>
+              <nav className="flex flex-col gap-4 mt-8">
+                {NAV_LINKS.map((link) => (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    onClick={handleScrollTo(link.href)}
+                    className="text-lg font-semibold text-foreground/70 hover:text-primary transition-colors border-b border-slate-50 pb-3"
+                  >
+                    {link.label}
+                  </a>
+                ))}
+                <div className="pt-4 flex flex-col gap-4">
+                  <Button onClick={handleScrollTo('#contact')} className="w-full h-12 gap-2 rounded-xl text-base">
+                    <Phone className="w-4 h-4" />
+                    Solicitar Turno
+                  </Button>
+                  <p className="text-xs text-center text-muted-foreground">
+                    Atención personalizada y profesional
+                  </p>
+                </div>
+              </nav>
+            </SheetContent>
+          </Sheet>
+        </div>
       </div>
     </header>
   );
