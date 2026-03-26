@@ -36,7 +36,7 @@ const specialties = [
 
 export default function SpecialtiesSection() {
   return (
-    <section id="specialties" className="py-24 bg-slate-50/50">
+    <section id="specialties" className="py-24 bg-white">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-primary">Especialidades</h2>
@@ -47,7 +47,7 @@ export default function SpecialtiesSection() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {specialties.map((item, index) => (
-            <Card key={index} className="group border-none shadow-md bg-white hover:bg-white hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 rounded-2xl overflow-hidden">
+            <Card key={index} className="group border-none shadow-md bg-white hover:bg-white hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 rounded-2xl overflow-hidden border border-slate-100">
               <CardContent className="p-8 space-y-4">
                 <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center shadow-sm group-hover:bg-primary transition-colors duration-300">
                   <div className="transition-colors duration-300">

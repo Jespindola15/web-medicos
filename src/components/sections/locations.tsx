@@ -19,7 +19,7 @@ const locations = [
 
 export default function LocationsSection() {
   return (
-    <section id="locations" className="py-24 bg-slate-50/50">
+    <section id="locations" className="py-24 bg-white">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-primary">Lugares de atención</h2>

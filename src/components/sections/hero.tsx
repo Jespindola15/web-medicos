@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from 'next/image';
@@ -11,7 +10,15 @@ export default function HeroSection() {
 
   const scrollTo = (id: string) => {
     const element = document.querySelector(id);
-    if (element) element.scrollIntoView({ behavior: 'smooth' });
+    if (element) {
+      const offset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
+    }
   };
 
   return (
@@ -38,7 +45,7 @@ export default function HeroSection() {
                 variant="outline" 
                 size="lg" 
                 onClick={() => scrollTo('#specialties')}
-                className="h-14 px-8 rounded-full text-base font-semibold gap-2"
+                className="h-14 px-8 rounded-full text-base font-semibold gap-2 border-primary text-primary hover:bg-primary/5"
               >
                 Ver especialidades
                 <ChevronRight className="w-4 h-4" />
