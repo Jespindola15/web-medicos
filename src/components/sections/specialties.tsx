@@ -4,32 +4,32 @@ import { Card, CardContent } from '@/components/ui/card';
 
 const specialties = [
   {
-    icon: <Activity className="w-8 h-8 text-primary" />,
+    icon: <Activity className="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Lesiones deportivas',
     description: 'Tratamiento integral de esguinces, desgarros y fracturas por estrés en atletas.',
   },
   {
-    icon: <Scissors className="w-8 h-8 text-primary" />,
+    icon: <Scissors className="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Cirugía de rodilla',
     description: 'Reparación de ligamentos cruzados y meniscos con técnicas avanzadas.',
   },
   {
-    icon: <Target className="w-8 h-8 text-primary" />,
+    icon: <Target className="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Artroscopia',
     description: 'Procedimientos mínimamente invasivos para articulaciones de hombro y rodilla.',
   },
   {
-    icon: <RefreshCcw className="w-8 h-8 text-primary" />,
+    icon: <RefreshCcw className="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Rehabilitación',
     description: 'Seguimiento personalizado para el retorno seguro a la actividad diaria.',
   },
   {
-    icon: <Bone className="w-8 h-8 text-primary" />,
+    icon: <Bone className="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Lesiones de hombro',
     description: 'Especialista en manguito rotador e inestabilidad articular.',
   },
   {
-    icon: <Stethoscope className="w-8 h-8 text-primary" />,
+    icon: <Stethoscope className="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Consulta traumatológica',
     description: 'Evaluación diagnóstica completa y planes de tratamiento preventivo.',
   },
@@ -51,7 +51,7 @@ export default function SpecialtiesSection() {
             <Card key={index} className="group border-none shadow-sm bg-slate-50/50 hover:bg-white hover:shadow-xl transition-all duration-300">
               <CardContent className="p-8 space-y-4">
                 <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm group-hover:bg-primary transition-colors duration-300">
-                  <div className="group-hover:text-white transition-colors duration-300">
+                  <div className="transition-colors duration-300">
                     {item.icon}
                   </div>
                 </div>
