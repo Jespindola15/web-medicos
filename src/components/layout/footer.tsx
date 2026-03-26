@@ -1,9 +1,34 @@
+"use client";
 
-import { Instagram, Linkedin } from 'lucide-react';
+import { Instagram, Linkedin, Share2 } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { useToast } from '@/hooks/use-toast';
 
 export default function Footer() {
+  const { toast } = useToast();
+
+  const handleShare = () => {
+    const shareData = {
+      title: 'Dr. Juan Pérez | Traumatología',
+      text: 'Atención médica especializada en Traumatología y Medicina del Deporte.',
+      url: window.location.href,
+    };
+
+    if (navigator.share && navigator.canShare && navigator.canShare(shareData)) {
+      navigator.share(shareData).catch(() => {
+        // Fallback if sharing is cancelled or fails
+      });
+    } else {
+      navigator.clipboard.writeText(window.location.href);
+      toast({
+        title: "Enlace copiado",
+        description: "El link de la página ha sido copiado al portapapeles.",
+      });
+    }
+  };
+
   return (
-    <footer className="bg-slate-900 text-slate-300 py-16 border-t">
+    <footer className="bg-slate-900 text-slate-300 py-16 border-t border-slate-800">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div className="space-y-4">
@@ -38,7 +63,7 @@ export default function Footer() {
           </div>
           
           <div className="space-y-4">
-            <h4 className="text-white font-bold uppercase tracking-wider text-xs">Redes Sociales</h4>
+            <h4 className="text-white font-bold uppercase tracking-wider text-xs">Conectar</h4>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300">
                 <Instagram className="w-5 h-5" />
@@ -46,6 +71,13 @@ export default function Footer() {
               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300">
                 <Linkedin className="w-5 h-5" />
               </a>
+              <button 
+                onClick={handleShare}
+                className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300"
+                title="Compartir página"
+              >
+                <Share2 className="w-5 h-5" />
+              </button>
             </div>
           </div>
         </div>
