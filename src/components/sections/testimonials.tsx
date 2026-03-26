@@ -1,57 +1,58 @@
 import { Star } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Card, CardContent } from '@/components/ui/card';
+import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const testimonials = [
   {
-    name: 'Dra. Sara L.',
-    avatar: 'SL',
-    testimonial: 'El fellowship fue una experiencia que cambió mi carrera. La mentoría fue invaluable y crecí enormemente como especialista. ¡No puedo recomendarlo lo suficiente!',
+    name: 'Roberto M.',
+    text: 'Excelente atención y profesionalismo. El Dr. Juan me explicó todo el tratamiento de mi rotura de ligamentos de forma muy clara. Hoy ya estoy volviendo a jugar al fútbol.',
+    rating: 5,
+    initials: 'RM'
   },
   {
-    name: 'Dr. Miguel B.',
-    avatar: 'MB',
-    testimonial: 'Llegué con una base sólida en radiología y me fui con una subespecialidad. Las conexiones y habilidades que obtuve no tienen precio.',
+    name: 'Lucía G.',
+    text: 'Fui por un dolor crónico de hombro y la mejoría fue inmediata tras el tratamiento. Un profesional muy humano que se preocupa de verdad por el seguimiento del paciente.',
+    rating: 5,
+    initials: 'LG'
   },
   {
-    name: 'Dra. Carla T.',
-    avatar: 'CT',
-    testimonial: 'Un programa increíblemente intensivo y gratificante. Empujó mis límites diagnósticos y me ayudó a refinar mi enfoque clínico.',
-  },
+    name: 'Carlos P.',
+    text: 'La cirugía artroscópica de rodilla fue un éxito. Destaco la puntualidad y la calidez de todo el equipo médico. Lo recomiendo sin ninguna duda.',
+    rating: 5,
+    initials: 'CP'
+  }
 ];
 
 export default function TestimonialsSection() {
   return (
-    <section id="testimonials" className="bg-background text-foreground py-20 sm:py-32">
-      <div className="container mx-auto max-w-7xl px-4 md:px-6">
-        <div className="mx-auto max-w-3xl text-center">
-          <h2 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-            Lo que Dicen Nuestros Fellows
-          </h2>
-          <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            Escucha directamente a los médicos que han experimentado el poder transformador de nuestro fellowship.
+    <section id="testimonials" className="py-32 bg-white">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center space-y-4 mb-20">
+          <h2 className="text-4xl lg:text-5xl font-bold tracking-tight text-primary">Opiniones de pacientes</h2>
+          <div className="w-20 h-1.5 bg-primary mx-auto rounded-full"></div>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto pt-4">
+            La satisfacción y recuperación de quienes confían en nosotros es nuestra mejor carta de presentación.
           </p>
         </div>
-        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {testimonials.map((item) => (
-            <Card key={item.name} className="flex flex-col bg-card">
-              <CardHeader className="flex flex-row items-center gap-4">
-                <Avatar>
-                  <AvatarFallback>{item.avatar}</AvatarFallback>
-                </Avatar>
-                <div>
-                  <CardTitle className="font-headline text-xl">{item.name}</CardTitle>
-                  <div className="flex text-accent">
-                    <Star className="h-5 w-5 fill-accent" />
-                    <Star className="h-5 w-5 fill-accent" />
-                    <Star className="h-5 w-5 fill-accent" />
-                    <Star className="h-5 w-5 fill-accent" />
-                    <Star className="h-5 w-5 fill-accent" />
-                  </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {testimonials.map((testimonial, index) => (
+            <Card key={index} className="border border-slate-100 bg-slate-50/50 rounded-[2rem] shadow-sm hover:shadow-md transition-shadow">
+              <CardContent className="p-8 space-y-6">
+                <div className="flex gap-1">
+                  {[...Array(testimonial.rating)].map((_, i) => (
+                    <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+                  ))}
                 </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-base text-muted-foreground">"{item.testimonial}"</p>
+                <p className="text-lg text-slate-700 leading-relaxed italic">
+                  "{testimonial.text}"
+                </p>
+                <div className="flex items-center gap-4 pt-4 border-t border-slate-100">
+                  <Avatar className="w-12 h-12 bg-primary text-primary-foreground font-bold border-2 border-white">
+                    <AvatarFallback>{testimonial.initials}</AvatarFallback>
+                  </Avatar>
+                  <div className="font-bold text-foreground">{testimonial.name}</div>
+                </div>
               </CardContent>
             </Card>
           ))}

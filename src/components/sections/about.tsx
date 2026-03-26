@@ -1,42 +1,46 @@
+import { ShieldCheck, HeartPulse, Microscope } from 'lucide-react';
+
 export default function AboutSection() {
   return (
-    <section id="about" className="py-24 bg-white relative overflow-hidden">
+    <section id="about" className="py-32 bg-white relative overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 relative z-10">
-        <div className="max-w-4xl mx-auto space-y-12">
-          <div className="text-center space-y-4">
-            <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-primary">Sobre el profesional</h2>
-            <div className="w-20 h-1.5 bg-primary mx-auto rounded-full"></div>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-5 gap-12 items-start">
-            <div className="md:col-span-3 space-y-6">
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Soy el Dr. Juan Pérez, médico especialista en Traumatología y Ortopedia con subespecialidad en Medicina del Deporte. Mi carrera se ha centrado en proporcionar soluciones avanzadas y mínimamente invasivas para lesiones del aparato locomotor.
-              </p>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Mi enfoque de trabajo prioriza la comunicación clara con el paciente, asegurando que cada persona comprenda su diagnóstico y las opciones de tratamiento disponibles. Utilizo tecnología de vanguardia y protocolos basados en las últimas investigaciones científicas para garantizar una recuperación segura y eficiente.
-              </p>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                He tenido el privilegio de trabajar con atletas de alto rendimiento, lo que me ha permitido perfeccionar técnicas de rehabilitación que ahora aplico a todos mis pacientes, independientemente de su nivel de actividad física.
+        <div className="max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+            <div className="lg:col-span-5 space-y-6">
+              <div className="w-16 h-1 bg-primary rounded-full mb-8"></div>
+              <h2 className="text-4xl lg:text-5xl font-bold tracking-tight text-foreground">
+                Compromiso con tu salud y rendimiento
+              </h2>
+              <p className="text-xl text-primary font-medium italic">
+                "Mi objetivo es que recuperes tu movilidad con la mayor seguridad y en el menor tiempo posible."
               </p>
             </div>
             
-            <div className="md:col-span-2 space-y-8 bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:scale-[1.02] transition-transform duration-300 shadow-sm">
-              <div>
-                <h4 className="text-primary font-bold mb-4 uppercase tracking-wider text-xs">Áreas de conocimiento</h4>
-                <ul className="space-y-3">
-                  {["Cirugía Artroscópica", "Traumatología Deportiva", "Ortopedia Regenerativa", "Rehabilitación Kinésica"].map((area) => (
-                    <li key={area} className="flex items-center gap-3 text-foreground font-medium">
-                      <div className="w-1.5 h-1.5 bg-primary rounded-full"></div>
-                      {area}
-                    </li>
-                  ))}
-                </ul>
+            <div className="lg:col-span-7 space-y-8">
+              <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
+                <p>
+                  Soy el Dr. Juan Pérez, médico especialista en Traumatología y Ortopedia. Mi trayectoria profesional se ha forjado en la intersección de la medicina de alta complejidad y el deporte de alto rendimiento, permitiéndome desarrollar un enfoque único para cada paciente.
+                </p>
+                <p>
+                  Entiendo que cada lesión es diferente y que detrás de cada diagnóstico hay una persona que desea volver a su rutina, a su deporte o simplemente a caminar sin dolor. Por eso, mi práctica se basa en una escucha activa y en el uso de técnicas mínimamente invasivas que respetan la biología del cuerpo.
+                </p>
               </div>
-              
-              <div className="pt-4 border-t border-slate-200">
-                <h4 className="text-primary font-bold mb-2 uppercase tracking-wider text-xs">Idiomas</h4>
-                <p className="text-sm font-medium text-muted-foreground">Español, Inglés, Portugués</p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6">
+                <div className="flex gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-100 hover:border-primary/20 transition-colors">
+                  <ShieldCheck className="w-6 h-6 text-primary shrink-0" />
+                  <div>
+                    <h4 className="font-bold text-foreground">Confianza Total</h4>
+                    <p className="text-sm text-muted-foreground">Diagnósticos claros y honestos sobre tu condición.</p>
+                  </div>
+                </div>
+                <div className="flex gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-100 hover:border-primary/20 transition-colors">
+                  <Microscope className="w-6 h-6 text-primary shrink-0" />
+                  <div>
+                    <h4 className="font-bold text-foreground">Tecnología Médica</h4>
+                    <p className="text-sm text-muted-foreground">Equipamiento de vanguardia para tratamientos precisos.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
