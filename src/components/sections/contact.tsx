@@ -1,115 +1,88 @@
+
 "use client";
 
-import { useActionState } from "react";
-import { useFormStatus } from "react-dom";
-import { useEffect, useRef } from "react";
-import { submitContactForm, type FormState } from "@/app/actions";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { useToast } from "@/hooks/use-toast";
-
-const initialState: FormState = {
-  message: "",
-  success: false,
-};
-
-function SubmitButton() {
-  const { pending } = useFormStatus();
-  return (
-    <Button type="submit" disabled={pending} size="lg" className="w-full lg:w-auto">
-      {pending ? "Enviando..." : "Enviar Mensaje"}
-    </Button>
-  );
-}
+import { MessageCircle, Mail, Send } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Textarea } from '@/components/ui/textarea';
+import { useToast } from '@/hooks/use-toast';
 
 export default function ContactSection() {
-  const [state, formAction] = useActionState(submitContactForm, initialState);
   const { toast } = useToast();
-  const formRef = useRef<HTMLFormElement>(null);
 
-  useEffect(() => {
-    if (state.message) {
-      if (state.success) {
-        toast({
-          title: "¡Éxito!",
-          description: state.message,
-        });
-        formRef.current?.reset();
-      } else if (!state.errors) {
-         toast({
-          title: "Error",
-          description: state.message,
-          variant: "destructive",
-        });
-      }
-    }
-  }, [state, toast]);
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    toast({
+      title: "Mensaje enviado",
+      description: "Nos pondremos en contacto contigo a la brevedad.",
+    });
+  };
 
   return (
-    <section id="contact" className="bg-background text-foreground py-20 sm:py-32">
-      <div className="container mx-auto max-w-7xl px-4 md:px-6">
-        <div className="mx-auto max-w-3xl text-center">
-          <h2 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-            Ponte en Contacto
-          </h2>
-          <p className="mt-6 text-lg leading-8 text-muted-foreground">
-            ¿Tienes preguntas o estás listo para aplicar? Rellena el formulario a continuación y nuestro equipo se pondrá en contacto contigo en breve.
-          </p>
-        </div>
-        <div className="mx-auto mt-16 max-w-2xl">
-          <form ref={formRef} action={formAction} className="space-y-6">
-            <div className="space-y-2">
-              <Input
-                id="name"
-                name="name"
-                type="text"
-                placeholder="Tu Nombre"
-                aria-describedby="name-error"
-                required
-                className="h-12"
-              />
-              {state.errors?.name && (
-                <p id="name-error" className="text-sm text-destructive">
-                  {state.errors.name[0]}
+    <section id="contact" className="py-24 bg-slate-50">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <div className="space-y-8">
+              <div className="space-y-4">
+                <h2 className="text-4xl font-bold tracking-tight">Contacto</h2>
+                <p className="text-xl text-muted-foreground">
+                  Estamos aquí para ayudarte. No dudes en enviarnos tu consulta o solicitar un turno.
                 </p>
-              )}
+              </div>
+              
+              <div className="space-y-6">
+                <Button size="lg" className="w-full h-16 rounded-2xl bg-[#25D366] hover:bg-[#128C7E] text-lg font-bold gap-3 shadow-lg hover:shadow-[#25D366]/20 transition-all">
+                  <MessageCircle className="w-6 h-6 fill-white" />
+                  Escribir por WhatsApp
+                </Button>
+                
+                <div className="flex items-center gap-4 p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                  <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                    <Mail className="w-6 h-6 text-primary" />
+                  </div>
+                  <div>
+                    <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Email de contacto</p>
+                    <p className="text-lg font-medium">contacto@drjuanperez.com</p>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div className="space-y-2">
-              <Input
-                id="email"
-                name="email"
-                type="email"
-                placeholder="Tu Correo Electrónico"
-                aria-describedby="email-error"
-                required
-                 className="h-12"
-              />
-              {state.errors?.email && (
-                <p id="email-error" className="text-sm text-destructive">
-                  {state.errors.email[0]}
-                </p>
-              )}
+            
+            <div className="bg-white p-10 rounded-3xl shadow-xl shadow-slate-200/50 border">
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="space-y-2">
+                  <label className="text-sm font-bold ml-1">Nombre completo</label>
+                  <Input 
+                    placeholder="Ej: Juan García" 
+                    className="h-12 bg-slate-50/50 border-slate-200 focus:bg-white transition-all rounded-xl"
+                    required
+                  />
+                </div>
+                <div className="space-y-2">
+                  <label className="text-sm font-bold ml-1">Correo electrónico</label>
+                  <Input 
+                    type="email" 
+                    placeholder="nombre@ejemplo.com" 
+                    className="h-12 bg-slate-50/50 border-slate-200 focus:bg-white transition-all rounded-xl"
+                    required
+                  />
+                </div>
+                <div className="space-y-2">
+                  <label className="text-sm font-bold ml-1">Tu consulta</label>
+                  <Textarea 
+                    placeholder="¿En qué podemos ayudarte?" 
+                    className="min-h-[120px] bg-slate-50/50 border-slate-200 focus:bg-white transition-all rounded-xl resize-none"
+                    required
+                  />
+                </div>
+                <Button type="submit" size="lg" className="w-full h-14 rounded-xl text-base font-bold gap-2">
+                  <Send className="w-4 h-4" />
+                  Enviar consulta
+                </Button>
+              </form>
             </div>
-            <div className="space-y-2">
-              <Textarea
-                id="message"
-                name="message"
-                placeholder="Tu Mensaje"
-                rows={6}
-                aria-describedby="message-error"
-                required
-              />
-              {state.errors?.message && (
-                <p id="message-error" className="text-sm text-destructive">
-                  {state.errors.message[0]}
-                </p>
-              )}
-            </div>
-            <div className="text-center">
-              <SubmitButton />
-            </div>
-          </form>
+          </div>
         </div>
       </div>
     </section>
