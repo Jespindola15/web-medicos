@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 import ScrollToTop from '@/components/layout/scroll-to-top';
 
 export const metadata: Metadata = {
-  title: 'Dr. Juan Pérez | Traumatología y Medicina del Deporte',
+  title: 'Dr. Juan Carlos| Traumatología y Medicina del Deporte',
   description: 'Atención médica basada en evidencia científica, enfocada en la recuperación y el rendimiento del paciente. Especialista en traumatología y lesiones deportivas.',
   keywords: ['traumatología', 'medicina del deporte', 'cirugía de rodilla', 'artroscopia', 'Dr. Juan Pérez', 'rehabilitación deportiva'],
   authors: [{ name: 'Dr. Juan Pérez' }],
