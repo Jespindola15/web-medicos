@@ -45,7 +45,7 @@ export default function HeroSection() {
             <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2">
               <Button size="lg" className="h-14 lg:h-16 px-8 lg:px-10 rounded-2xl text-base lg:text-lg font-bold gap-3 bg-[#25D366] hover:bg-[#128C7E] border-none shadow-xl shadow-[#25D366]/20 transition-all active:scale-95">
                 <MessageCircle className="w-5 h-5 lg:w-6 lg:h-6 fill-white" />
-                WhatsApp Directo
+                WhatsApp
               </Button>
               <Button 
                 variant="outline" 
